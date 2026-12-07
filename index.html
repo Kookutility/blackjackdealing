@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 크리에이터 툴 가이드 | 실전 워크플로우 모음</title>
+  <meta name="description" content="영상 생성, 음성 합성 등 실무에 바로 쓰는 AI 툴 정리 및 공식 체험 링크 안내">
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #151923;
+      --border: #252b3b;
+      --text: #f3f5f8;
+      --muted: #9aa3b2;
+      --accent: #6c8cff;
+      --accent-hover: #5374f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(108, 140, 255, 0.12);
+      border: 1px solid rgba(108, 140, 255, 0.25);
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.3;
+      margin: 0 0 10px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      font-size: 20px;
+      margin: 0 0 6px;
+    }
+    .tag {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    ul {
+      margin: 0 0 20px;
+      padding-left: 18px;
+      color: #d8deea;
+      font-size: 14px;
+    }
+    li { margin-bottom: 6px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      cursor: default;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">AI 크리에이터 툴 노트</span>
+      <h1>실전 AI 영상·음성 툴 바로가기</h1>
+      <p class="lead">블로그에서 다룬 AI 도구의 공식 체험 페이지와 핵심 포인트를 한곳에 모았습니다.</p>
+    </header>
+
+    <section class="card" id="pixverse">
+      <h2>PixVerse — 텍스트·이미지 AI 영상 생성</h2>
+      <div class="tag">쇼츠·릴스·프로모션 영상 제작용</div>
+      <ul>
+        <li>이미지 한 장이나 프롬프트로 5~10초 고화질 영상 생성</li>
+        <li>무료 크레딧으로 바로 테스트 가능, 유료 플랜 전환 시 워터마크 제거 및 고속 렌더링</li>
+        <li>모바일 앱·웹 동시 지원</li>
+      </ul>
+      <a class="btn" href="./pixverse/">PixVerse 가이드 &amp; 공식 시작하기 →</a>
+    </section>
+
+    <section class="card" id="elevenlabs">
+      <h2>ElevenLabs — 자연스러운 AI 더빙·음성 합성</h2>
+      <div class="tag">준비 중 (PartnerStack 연동 예정)</div>
+      <ul>
+        <li>한국어·영어 다국어 보이스 클로닝 및 영상 내레이션 생성</li>
+        <li>유튜브 쇼츠·블로그 영상 더빙 자동화에 활용</li>
+      </ul>
+      <span class="btn btn-ghost">링크 준비 중</span>
+    </section>
+
+    <footer>
+      안내: 본 페이지의 일부 외부 이동 링크에는 파트너 제휴 링크가 포함될 수 있으며, 이에 따른 소정의 수수료를 제공받을 수 있습니다.
+    </footer>
+  </div>
+</body>
+</html>
