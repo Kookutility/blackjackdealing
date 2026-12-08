@@ -1,0 +1,158 @@
+:root {
+  --bg: #0b0d12;
+  --card: #151923;
+  --card-2: #1b2130;
+  --border: #252b3b;
+  --text: #f3f5f8;
+  --muted: #9aa3b2;
+  --accent: #6c8cff;
+  --accent-hover: #5374f0;
+  --green: #4bd6a1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+}
+header { margin-bottom: 28px; }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(108, 140, 255, 0.12);
+  border: 1px solid rgba(108, 140, 255, 0.25);
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+h1 { font-size: 28px; line-height: 1.32; margin: 0 0 10px; letter-spacing: -0.01em; }
+.lead { color: var(--muted); font-size: 15px; margin: 0; }
+.disclosure {
+  font-size: 12px;
+  color: var(--muted);
+  background: rgba(108, 140, 255, 0.06);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 18px 0 26px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+.card h2 { font-size: 20px; margin: 0 0 6px; line-height: 1.4; }
+.card h2 .en { color: var(--accent); }
+.tag { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+ul { margin: 0 0 20px; padding-left: 18px; color: #d8deea; font-size: 14px; }
+li { margin-bottom: 6px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn {
+  display: inline-block;
+  padding: 12px 18px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 10px;
+  transition: background 0.15s ease;
+}
+.btn:hover { background: var(--accent-hover); }
+.btn-sub {
+  display: inline-block;
+  padding: 12px 16px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: #cdd4e2;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 10px;
+}
+.btn-sub:hover { border-color: var(--accent); color: #fff; }
+.btn-ghost {
+  display: inline-block;
+  padding: 12px 18px;
+  background: transparent;
+  border: 1px dashed var(--border);
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 10px;
+}
+h3 { font-size: 16px; margin: 26px 0 10px; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 560px;
+}
+th, td {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { color: var(--muted); font-weight: 600; background: var(--card-2); }
+td:first-child, th:first-child { white-space: nowrap; color: #cdd4e2; }
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0; }
+.steps li {
+  position: relative;
+  padding: 12px 0 12px 42px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.steps li:last-child { border-bottom: 0; }
+.steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(108, 140, 255, 0.15);
+  border: 1px solid rgba(108, 140, 255, 0.3);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.muted { color: var(--muted); font-size: 13px; }
+.note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.back {
+  display: inline-block;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+.back:hover { color: #fff; }
+footer {
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+footer a { color: var(--muted); }
